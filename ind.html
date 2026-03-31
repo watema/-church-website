@@ -1,0 +1,414 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Acts 13 Sending Church International - Raise. Equip. Send."
+  />
+  <title>Acts 13 Sending Church International</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <img
+          src="https://via.placeholder.com/56x56.png?text=A13"
+          alt="Acts 13 logo"
+          class="logo"
+        />
+        <div>
+          <h1>Acts 13 Sending Church International</h1>
+          <p>Raise. Equip. Send.</p>
+        </div>
+      </div>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="siteNav">
+        <a href="#about">About</a>
+        <a href="#mission">Mission</a>
+        <a href="#values">Values</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#beliefs">Beliefs</a>
+        <a href="#contact">Contact</a>
+        <a href="/admin" class="admin-link" style="color: var(--gold);">📊 Admin</a>
+        <a href="#" class="login-link" onclick="openModal('loginModal')">Login</a>
+        <a href="#" class="register-link" onclick="openModal('registerModal')">Register</a>
+        <div class="user-menu" style="display: none;">
+          <span class="user-name"></span>
+          <a href="#" onclick="logout()">Logout</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Welcome Home</p>
+          <h2>Growing disciples, building families, and reaching nations.</h2>
+          <p>
+            We are a Christ-centered church community committed to worship,
+            discipleship, and sending believers into purpose.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn">Join Us</a>
+            <a href="#about" class="btn btn-outline">Learn More</a>
+            <button class="btn btn-outline" onclick="openModal('prayerModal')">Prayer Request</button>
+            <button class="btn btn-outline" onclick="openModal('donationModal')">Donate</button>
+            <button class="btn btn-outline" onclick="openModal('registerModal')">Register</button>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <img
+            src="https://images.unsplash.com/photo-1438232992991-995b7058bbb3?auto=format&fit=crop&w=1000&q=80"
+            alt="Church gathering"
+          />
+          <div class="hero-card-text">
+            <h3>Sunday Worship</h3>
+            <p>9:00 AM - Main Auditorium</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Us</h2>
+        <p class="section-lead">
+          Acts 13 Sending Church International is a family of believers passionate
+          about prayer, the Word, and global mission.
+        </p>
+
+        <div class="grid two">
+          <article class="card">
+            <h3>Our Heart</h3>
+            <p>
+              To love God deeply, love people genuinely, and serve with humility.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Our Foundation</h3>
+            <p>
+              We are anchored in Scripture and empowered by the Holy Spirit for
+              daily life and ministry.
+            </p>
+          </article>
+        </div>
+
+        <div class="stats">
+          <article class="card">
+            <h3>Our Calling</h3>
+            <p>Raise disciples who reflect Christ in every sphere of life.</p>
+          </article>
+          <article class="card">
+            <h3>Our Declaration</h3>
+            <p>Jesus is Lord, and His Gospel transforms lives and nations.</p>
+          </article>
+          <article class="card">
+            <h3>Our Culture</h3>
+            <p>Faith, excellence, compassion, and kingdom-minded service.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="mission" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Our Mission & Vision</h2>
+        <div class="grid two">
+          <article class="mission-box">
+            <h3>Mission</h3>
+            <p>
+              To raise mature believers, equip them through sound doctrine, and
+              send them into ministry and mission.
+            </p>
+          </article>
+          <article class="mission-box">
+            <h3>Vision</h3>
+            <p>
+              A global network of transformed communities reflecting the love and
+              power of Jesus Christ.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="values" class="section">
+      <div class="container">
+        <h2 class="section-title">Core Values</h2>
+        <div class="values-grid">
+          <article class="value-card">Prayer</article>
+          <article class="value-card">Discipleship</article>
+          <article class="value-card">Holiness</article>
+          <article class="value-card">Worship</article>
+          <article class="value-card">Evangelism</article>
+          <article class="value-card">Service</article>
+          <article class="value-card">Excellence</article>
+          <article class="value-card">Community</article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Life in Ministry</h2>
+        <div class="gallery-grid">
+          <img src="https://images.unsplash.com/photo-1473177104440-ffee2f376098?auto=format&fit=crop&w=800&q=80" alt="Worship moment" />
+          <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=80" alt="Prayer gathering" />
+          <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=800&q=80" alt="Church community" />
+          <img src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?auto=format&fit=crop&w=800&q=80" alt="Fellowship" />
+        </div>
+      </div>
+    </section>
+
+    <section id="beliefs" class="section">
+      <div class="container">
+        <h2 class="section-title">What We Believe</h2>
+        <ol class="belief-list">
+          <li>There is one God: Father, Son, and Holy Spirit.</li>
+          <li>The Bible is God’s inspired and authoritative Word.</li>
+          <li>Salvation is by grace through faith in Jesus Christ.</li>
+          <li>The Church is called to disciple all nations.</li>
+          <li>Jesus will return in glory and reign forever.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Contact Us</h2>
+        <div class="grid two contact-wrap">
+          <div>
+            <ul class="contact-list">
+              <li><strong>Address:</strong> Your church address here</li>
+              <li><strong>Phone:</strong> +000 000 0000</li>
+              <li><strong>Email:</strong> info@acts13church.org</li>
+            </ul>
+          </div>
+
+          <form id="contactForm" class="contact-form">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required />
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required />
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+            <p id="formStatus" class="form-status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year"></span> Acts 13 Sending Church International. All rights reserved @26.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+  <!-- Registration Modal -->
+  <div id="registerModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('registerModal')">&times;</span>
+      <h2>Create Account</h2>
+      <form id="registrationForm" class="auth-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="firstName">First Name</label>
+            <input id="firstName" name="firstName" type="text" required />
+          </div>
+          <div class="form-group">
+            <label for="lastName">Last Name</label>
+            <input id="lastName" name="lastName" type="text" required />
+          </div>
+        </div>
+        <label for="regEmail">Email</label>
+        <input id="regEmail" name="email" type="email" required />
+        
+        <label for="regPhone">Phone</label>
+        <input id="regPhone" name="phone" type="tel" />
+        
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" required />
+        
+        <label for="confirmPassword">Confirm Password</label>
+        <input id="confirmPassword" name="confirmPassword" type="password" required />
+        
+        <div class="form-group">
+          <label for="address">Address</label>
+          <input id="address" name="address.street" type="text" placeholder="Street Address" />
+          <div class="form-row">
+            <input id="city" name="address.city" type="text" placeholder="City" />
+            <input id="state" name="address.state" type="text" placeholder="State" />
+            <input id="zipCode" name="address.zipCode" type="text" placeholder="ZIP Code" />
+          </div>
+        </div>
+        
+        <button type="submit" class="btn">Create Account</button>
+        <p class="form-status"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Login Modal -->
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('loginModal')">&times;</span>
+      <h2>Login</h2>
+      <form id="loginForm" class="auth-form">
+        <label for="loginEmail">Email</label>
+        <input id="loginEmail" name="email" type="email" required />
+        
+        <label for="loginPassword">Password</label>
+        <input id="loginPassword" name="password" type="password" required />
+        
+        <button type="submit" class="btn">Login</button>
+        <p class="form-status"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Prayer Request Modal -->
+  <div id="prayerModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('prayerModal')">&times;</span>
+      <h2>Submit Prayer Request</h2>
+      <form id="prayerForm" class="auth-form">
+        <label for="prayerName">Name</label>
+        <input id="prayerName" name="name" type="text" required />
+        
+        <label for="prayerEmail">Email</label>
+        <input id="prayerEmail" name="email" type="email" />
+        
+        <label for="prayerPhone">Phone</label>
+        <input id="prayerPhone" name="phone" type="tel" />
+        
+        <label for="prayerCategory">Category</label>
+        <select id="prayerCategory" name="category">
+          <option value="health">Health</option>
+          <option value="family">Family</option>
+          <option value="career">Career</option>
+          <option value="spiritual">Spiritual</option>
+          <option value="financial">Financial</option>
+          <option value="other">Other</option>
+        </select>
+        
+        <label for="prayerRequest">Prayer Request</label>
+        <textarea id="prayerRequest" name="request" rows="5" required></textarea>
+        
+        <div class="checkbox-group">
+          <label>
+            <input type="checkbox" name="isAnonymous"> Submit anonymously
+          </label>
+          <label>
+            <input type="checkbox" name="isPublic"> Share publicly
+          </label>
+        </div>
+        
+        <button type="submit" class="btn">Submit Prayer Request</button>
+        <p class="form-status"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Donation Modal -->
+  <div id="donationModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('donationModal')">&times;</span>
+      <h2>Make a Donation</h2>
+      <form id="donationForm" class="auth-form">
+        <label for="donorName">Name</label>
+        <input id="donorName" name="donorName" type="text" required />
+        
+        <label for="donorEmail">Email</label>
+        <input id="donorEmail" name="email" type="email" required />
+        
+        <label for="donorPhone">Phone</label>
+        <input id="donorPhone" name="phone" type="tel" />
+        
+        <label for="donationAmount">Amount ($)</label>
+        <input id="donationAmount" name="amount" type="number" min="1" step="0.01" required />
+        
+        <label for="donationType">Donation Type</label>
+        <select id="donationType" name="donationType">
+          <option value="tithe">Tithe</option>
+          <option value="offering">Offering</option>
+          <option value="building-fund">Building Fund</option>
+          <option value="missions">Missions</option>
+          <option value="outreach">Outreach</option>
+          <option value="other">Other</option>
+        </select>
+        
+        <label for="paymentMethod">Payment Method</label>
+        <select id="paymentMethod" name="paymentMethod">
+          <option value="credit-card">Credit Card</option>
+          <option value="debit-card">Debit Card</option>
+          <option value="bank-transfer">Bank Transfer</option>
+          <option value="check">Check</option>
+        </select>
+        
+        <label for="frequency">Frequency</label>
+        <select id="frequency" name="frequency">
+          <option value="one-time">One-time</option>
+          <option value="weekly">Weekly</option>
+          <option value="monthly">Monthly</option>
+          <option value="yearly">Yearly</option>
+        </select>
+        
+        <div class="checkbox-group">
+          <label>
+            <input type="checkbox" name="isAnonymous"> Donate anonymously
+          </label>
+        </div>
+        
+        <label for="donationNotes">Notes (Optional)</label>
+        <textarea id="donationNotes" name="notes" rows="3"></textarea>
+        
+        <button type="submit" class="btn">Process Donation</button>
+        <p class="form-status"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Event Registration Modal -->
+  <div id="eventModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('eventModal')">&times;</span>
+      <h2>Register for Event</h2>
+      <form id="eventRegistrationForm" class="auth-form">
+        <label for="eventRegName">Name</label>
+        <input id="eventRegName" name="name" type="text" required />
+        
+        <label for="eventRegEmail">Email</label>
+        <input id="eventRegEmail" name="email" type="email" required />
+        
+        <label for="eventRegPhone">Phone</label>
+        <input id="eventRegPhone" name="phone" type="tel" />
+        
+        <label for="specialRequirements">Special Requirements (Optional)</label>
+        <textarea id="specialRequirements" name="specialRequirements" rows="3"></textarea>
+        
+        <button type="submit" class="btn">Register</button>
+        <p class="form-status"></p>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
